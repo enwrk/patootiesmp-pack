@@ -19,7 +19,7 @@
             },
             {
               "type": "minecraft:dye",
-              "default": 15504986
+              "default": -1272230
             }
           ]
         }
@@ -41,7 +41,7 @@
           },
           {
             "type": "minecraft:dye",
-            "default": 15504986
+            "default": -1272230
           }
         ]
       }
