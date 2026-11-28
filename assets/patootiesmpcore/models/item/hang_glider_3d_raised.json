@@ -1,0 +1,63 @@
+{
+  "parent": "patootiesmpcore:item/hang_glider_3d",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -100,
+        0,
+        0
+      ],
+      "translation": [
+        -4,
+        1.1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -100,
+        0,
+        0
+      ],
+      "translation": [
+        -4,
+        1.1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        61.54,
+        -10.8,
+        35.04
+      ],
+      "translation": [
+        -2.89,
+        2.46,
+        -3.23
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        61.54,
+        -10.8,
+        35.04
+      ],
+      "translation": [
+        -2.89,
+        2.46,
+        -3.23
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    }
+  }
+}

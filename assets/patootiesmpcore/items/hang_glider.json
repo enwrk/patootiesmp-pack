@@ -16,8 +16,16 @@
       }
     ],
     "fallback": {
-      "type": "minecraft:model",
-      "model": "patootiesmpcore:item/hang_glider_3d"
+      "type": "minecraft:condition",
+      "property": "minecraft:using_item",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "patootiesmpcore:item/hang_glider_3d_raised"
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "patootiesmpcore:item/hang_glider_3d"
+      }
     }
   }
 }
