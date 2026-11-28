@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "patootiesmpcore:item/hang_glider_open"
+    "model": "patootiesmpcore:item/hang_glider_open",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": 15504986
+      }
+    ]
   }
 }
