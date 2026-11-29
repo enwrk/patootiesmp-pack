@@ -1,0 +1,19 @@
+{
+	"parent": "mcdw:item/model_pick",
+	"textures": {
+		"layer0": "mcdw:item/picks/pick_mountaineer_pick",
+		"particle": "mcdw:item/picks/pick_mountaineer_pick"
+	},
+	"gui_light": "front",
+	"display": {
+		"head": {
+			"rotation": [0, 0, 0],
+			"translation": [0, 2, 0],
+			"scale":[ 0.5, 0.5, 0.5 ]
+		},
+		"ground": {
+			"translation": [ 0, 2, 0 ],
+			"scale": [ 0.5, 0.5, 0.5 ]
+		}
+	}
+}
