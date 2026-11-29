@@ -1,1 +1,1 @@
-{"parent":"minecraft:item/generated","textures":{"layer0":"pdvfx:item/ring_glow","layer1":"pdvfx:item/ring_core"}}
+{"textures": {"ring": "pdvfx:item/ring", "particle": "pdvfx:item/ring"}, "elements": [{"from": [0, 0, 8], "to": [16, 16, 8], "shade": false, "faces": {"north": {"uv": [16, 0, 0, 16], "texture": "#ring", "tintindex": 0}, "south": {"uv": [0, 0, 16, 16], "texture": "#ring", "tintindex": 0}}}]}
