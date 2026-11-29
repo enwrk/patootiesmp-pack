@@ -1,0 +1,93 @@
+{
+  "gong_of_weakening": {
+    "subtitle": "sounds.dungeonsartifacts.gong_of_weakening",
+    "sounds": [
+      "dungeonsartifacts:gong_of_weakening"
+    ]
+  },
+  "soul_healer": {
+    "subtitle": "sounds.dungeonsartifacts.soul_healer",
+    "sounds": [
+      "dungeonsartifacts:soul_healer"
+    ]
+  },
+  "death_cap_mushroom": {
+    "subtitle": "sounds.dungeonsartifacts.death_cap_mushroom",
+    "sounds": [
+      "dungeonsartifacts:death_cap_mushroom"
+    ]
+  },
+  "corrupted_beacon": {
+    "subtitle": "sounds.dungeonsartifacts.corrupted_beacon",
+    "sounds": [
+      "dungeonsartifacts:corrupted_beacon"
+    ]
+  },
+  "iron_hide_amulet": {
+    "subtitle": "sounds.dungeonsartifacts.iron_hide_amulet",
+    "sounds": [
+      "dungeonsartifacts:iron_hide_amulet"
+    ]
+  },
+  "updraft_tome": {
+    "subtitle": "sounds.dungeonsartifacts.updraft_tome",
+    "sounds": [
+      "dungeonsartifacts:updraft_tome"
+    ]
+  },
+  "spinblade": {
+    "subtitle": "sounds.dungeonsartifacts.spinblade",
+    "sounds": [
+      "dungeonsartifacts:spinblade"
+    ]
+  },
+  "wind_horn": {
+    "subtitle": "sounds.dungeonsartifacts.wind_horn",
+    "sounds": [
+      "dungeonsartifacts:wind_horn"
+    ]
+  },
+  "harvester": {
+    "subtitle": "sounds.dungeonsartifacts.harvester",
+    "sounds": [
+      "dungeonsartifacts:harvester"
+    ]
+  },
+
+  "soul_wizard_death": {
+    "subtitle": "sounds.dungeonsartifacts.soul_wizard_death",
+    "sounds": [
+      "dungeonsartifacts:soul_wizard_death"
+    ]
+  },
+  "soul_wizard_hurt": {
+    "subtitle": "sounds.dungeonsartifacts.soul_wizard_hurt",
+    "sounds": [
+      "dungeonsartifacts:soul_wizard_hurt"
+    ]
+  },
+  "soul_wizard_attack": {
+    "subtitle": "sounds.dungeonsartifacts.soul_wizard_attack",
+    "sounds": [
+      "dungeonsartifacts:soul_wizard_attack"
+    ]
+  },
+  "soul_wizard_summon": {
+    "subtitle": "sounds.dungeonsartifacts.soul_wizard_summon",
+    "sounds": [
+      "dungeonsartifacts:soul_wizard_summon"
+    ]
+  },
+  "satchel_of_elements": {
+    "subtitle": "sounds.dungeonsartifacts.satchel_of_elements",
+    "sounds": [
+      "dungeonsartifacts:satchel_of_elements"
+    ]
+  },
+  "totem_of_regeneration": {
+    "subtitle": "sounds.dungeonsartifacts.totem_of_regeneration",
+    "sounds": [
+      "dungeonsartifacts:totem_of_regeneration"
+    ]
+  }
+}
