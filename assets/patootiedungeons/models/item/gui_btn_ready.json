@@ -1,0 +1,61 @@
+{
+ "textures": {
+  "t": "patootiedungeons:item/gui_btn_ready",
+  "particle": "patootiedungeons:item/gui_btn_ready"
+ },
+ "gui_light": "front",
+ "elements": [
+  {
+   "from": [
+    -16,
+    0,
+    7.5
+   ],
+   "to": [
+    32,
+    16,
+    8.5
+   ],
+   "shade": false,
+   "faces": {
+    "south": {
+     "uv": [
+      0,
+      0,
+      16,
+      16
+     ],
+     "texture": "#t"
+    },
+    "north": {
+     "uv": [
+      16,
+      0,
+      0,
+      16
+     ],
+     "texture": "#t"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1.125,
+    1.125,
+    1.125
+   ]
+  }
+ }
+}
