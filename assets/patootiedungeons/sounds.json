@@ -1,0 +1,10 @@
+{
+  "music_disc.nymii_theme": {
+    "sounds": [
+      {
+        "name": "patootiedungeons:records/nymii_theme",
+        "stream": true
+      }
+    ]
+  }
+}
