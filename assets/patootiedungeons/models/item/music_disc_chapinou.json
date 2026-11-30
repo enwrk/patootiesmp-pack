@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/template_music_disc",
   "textures": {
-    "layer0": "patootiedungeons:item/music_disc_nymii"
+    "layer0": "patootiedungeons:item/music_disc_chapinou"
   }
 }
