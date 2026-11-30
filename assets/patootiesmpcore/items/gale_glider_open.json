@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "patootiesmpcore:item/gale_glider_open",
+    "tints": [
+      {
+        "type": "minecraft:dye",
+        "default": -7351313
+      }
+    ]
+  }
+}
