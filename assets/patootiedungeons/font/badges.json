@@ -1,0 +1,91 @@
+{
+ "providers": [
+  {
+   "type": "space",
+   "advances": {
+    "\ue3ff": 2
+   }
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/commune.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue300"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/rare.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue301"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/unique.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue302"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/mythique.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue303"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/arme.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue304"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/arc.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue305"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/arbalete.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue306"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/armure.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue307"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/badges/artefact.png",
+   "ascent": 8,
+   "height": 10,
+   "chars": [
+    "\ue308"
+   ]
+  }
+ ]
+}

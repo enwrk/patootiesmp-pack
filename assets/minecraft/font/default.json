@@ -81,7 +81,7 @@
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/scene_caption.png",
    "ascent": -59,
-   "height": 24,
+   "height": 32,
    "chars": [
     "\ue206"
    ]
@@ -134,8 +134,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/label_empty.png",
-   "ascent": -13,
-   "height": 6,
+   "ascent": -10,
+   "height": 8,
    "chars": [
     "\ue20c"
    ]
@@ -143,8 +143,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/label_common.png",
-   "ascent": -12,
-   "height": 7,
+   "ascent": -9,
+   "height": 10,
    "chars": [
     "\ue20d"
    ]
@@ -152,8 +152,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/label_rare.png",
-   "ascent": -12,
-   "height": 7,
+   "ascent": -9,
+   "height": 10,
    "chars": [
     "\ue20e"
    ]
@@ -161,8 +161,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/label_unique.png",
-   "ascent": -12,
-   "height": 7,
+   "ascent": -9,
+   "height": 10,
    "chars": [
     "\ue20f"
    ]
@@ -170,8 +170,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/label_mythic.png",
-   "ascent": -12,
-   "height": 7,
+   "ascent": -9,
+   "height": 10,
    "chars": [
     "\ue210"
    ]
@@ -206,7 +206,7 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/btn_ready.png",
-   "ascent": -43,
+   "ascent": -44,
    "height": 14,
    "chars": [
     "\ue214"
@@ -215,7 +215,7 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/btn_off.png",
-   "ascent": -43,
+   "ascent": -44,
    "height": 14,
    "chars": [
     "\ue215"
@@ -224,7 +224,7 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/btn_busy.png",
-   "ascent": -43,
+   "ascent": -44,
    "height": 14,
    "chars": [
     "\ue216"
@@ -233,7 +233,7 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/eicon.png",
-   "ascent": -45,
+   "ascent": -23,
    "height": 6,
    "chars": [
     "\ue217"
@@ -242,8 +242,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e0.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue218"
    ]
@@ -251,8 +251,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e1.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue219"
    ]
@@ -260,8 +260,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e2.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21a"
    ]
@@ -269,8 +269,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e3.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21b"
    ]
@@ -278,8 +278,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e4.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21c"
    ]
@@ -287,8 +287,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e5.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21d"
    ]
@@ -296,8 +296,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e6.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21e"
    ]
@@ -305,8 +305,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e7.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue21f"
    ]
@@ -314,8 +314,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e8.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue220"
    ]
@@ -323,8 +323,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/e9.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue221"
    ]
@@ -332,8 +332,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/eplus.png",
-   "ascent": -45,
-   "height": 6,
+   "ascent": -22,
+   "height": 8,
    "chars": [
     "\ue222"
    ]
@@ -341,7 +341,7 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/sicon.png",
-   "ascent": -53,
+   "ascent": -32,
    "height": 6,
    "chars": [
     "\ue223"
@@ -350,8 +350,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s0.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue224"
    ]
@@ -359,8 +359,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s1.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue225"
    ]
@@ -368,8 +368,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s2.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue226"
    ]
@@ -377,8 +377,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s3.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue227"
    ]
@@ -386,8 +386,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s4.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue228"
    ]
@@ -395,8 +395,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s5.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue229"
    ]
@@ -404,8 +404,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s6.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue22a"
    ]
@@ -413,8 +413,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s7.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue22b"
    ]
@@ -422,8 +422,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s8.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue22c"
    ]
@@ -431,8 +431,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/s9.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue22d"
    ]
@@ -440,8 +440,8 @@
   {
    "type": "bitmap",
    "file": "patootiedungeons:gui/forge/splus.png",
-   "ascent": -53,
-   "height": 6,
+   "ascent": -31,
+   "height": 8,
    "chars": [
     "\ue22e"
    ]
