@@ -9,10 +9,10 @@
 #include <minecraft:dynamictransforms.glsl>
 #include <minecraft:projection.glsl>
 
-#define PD_HUD_W 144.0
+#define PD_HUD_W 124.0
 #define PD_MARGIN 2.0
 #define PD_TOP 2.0
-#define PD_HEAD_SCALE 3.0
+#define PD_HEAD_SCALE 2.0
 
 layout(location = 0) in vec3 Position;
 layout(location = 1) in vec4 Color;
