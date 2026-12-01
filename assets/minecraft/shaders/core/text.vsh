@@ -11,6 +11,7 @@
 
 #define PD_HUD_W 144.0
 #define PD_MARGIN 2.0
+#define PD_TOP 2.0
 #define PD_HEAD_SCALE 3.0
 
 layout(location = 0) in vec3 Position;
@@ -52,7 +53,11 @@ void main() {
             pdPos.xy += vec2(pdRight, pdBottom) * (PD_HEAD_SCALE - 1.0);
         }
         gl_Position = ProjMat * ModelViewMat * vec4(pdPos, 1.0);
-        gl_Position.x += (-1.0 + (PD_MARGIN + PD_HUD_W * 0.5) * ProjMat[0][0]) * gl_Position.w;
+        // le client place le titre à floor(largeur / 2) - largeur_titre / 2 (division entière) : on part de là, au pixel près
+        float pdGuiW = 2.0 / ProjMat[0][0];
+        float pdLeft = floor(pdGuiW * 0.5 + 0.001) - PD_HUD_W * 0.5;
+        gl_Position.x += (PD_MARGIN - pdLeft) * ProjMat[0][0] * gl_Position.w;
+        gl_Position.y += PD_TOP * ProjMat[1][1] * gl_Position.w;
         vertexColor = vec4(1.0, 1.0, 1.0, Color.a);
     }
 #endif
