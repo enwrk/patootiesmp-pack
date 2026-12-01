@@ -25,389 +25,1928 @@
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/badge.png",
-   "ascent": 8,
-   "height": 16,
+   "file": "patootiedungeons:font/hud/back.png",
+   "ascent": 9,
+   "height": 45,
    "chars": [
     "\ue400"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_0.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/frame.png",
+   "ascent": 8,
+   "height": 26,
    "chars": [
     "\ue401"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_1.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/icon.png",
+   "ascent": -3,
+   "height": 12,
    "chars": [
     "\ue402"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_2.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_0_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue403"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_3.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_0_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue404"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_4.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_0_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue405"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_5.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_0_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue406"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_6.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/xp_0.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue407"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_7.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_1_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue408"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_8.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_1_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue409"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_9.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_1_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue40a"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_10.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_1_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue40b"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_11.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/xp_1.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue40c"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_12.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_2_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue40d"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_13.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_2_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue40e"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_14.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_2_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue40f"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_15.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_2_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue410"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_16.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/xp_2.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue411"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_17.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_3_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue412"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_18.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_3_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue413"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_19.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_3_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue414"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/soul_20.png",
-   "ascent": 5,
-   "height": 10,
+   "file": "patootiedungeons:font/hud/souls_3_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue415"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_0.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/xp_3.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue416"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_1.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_4_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue417"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_2.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_4_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue418"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_3.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_4_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue419"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_4.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_4_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue41a"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_5.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/xp_4.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue41b"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_6.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_5_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue41c"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_7.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_5_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue41d"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_8.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_5_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue41e"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_9.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_5_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue41f"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_10.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/xp_5.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue420"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_11.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_6_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue421"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_12.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_6_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue422"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_13.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_6_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue423"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_14.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_6_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue424"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_15.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/xp_6.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue425"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_16.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_7_0.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue426"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_17.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_7_1.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue427"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_18.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_7_2.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue428"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_19.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/souls_7_3.png",
+   "ascent": -5,
+   "height": 9,
    "chars": [
     "\ue429"
    ]
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/xp_20.png",
-   "ascent": -6,
-   "height": 3,
+   "file": "patootiedungeons:font/hud/xp_7.png",
+   "ascent": -16,
+   "height": 4,
    "chars": [
     "\ue42a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_8_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue42b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_8_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue42c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_8_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue42d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_8_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue42e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_8.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue42f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_9_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue430"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_9_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue431"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_9_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue432"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_9_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue433"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_9.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue434"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_10_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue435"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_10_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue436"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_10_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue437"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_10_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue438"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_10.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue439"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_11_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue43a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_11_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue43b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_11_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue43c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_11_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue43d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_11.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue43e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_12_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue43f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_12_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue440"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_12_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue441"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_12_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue442"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_12.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue443"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_13_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue444"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_13_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue445"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_13_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue446"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_13_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue447"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_13.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue448"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_14_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue449"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_14_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue44a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_14_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue44b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_14_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue44c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_14.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue44d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_15_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue44e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_15_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue44f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_15_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue450"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_15_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue451"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_15.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue452"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_16_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue453"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_16_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue454"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_16_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue455"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_16_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue456"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_16.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue457"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_17_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue458"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_17_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue459"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_17_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue45a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_17_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue45b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_17.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue45c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_18_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue45d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_18_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue45e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_18_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue45f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_18_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue460"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_18.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue461"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_19_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue462"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_19_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue463"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_19_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue464"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_19_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue465"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_19.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue466"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_20_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue467"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_20_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue468"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_20_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue469"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_20_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue46a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_20.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue46b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_21_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue46c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_21_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue46d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_21_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue46e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_21_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue46f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_21.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue470"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_22_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue471"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_22_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue472"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_22_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue473"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_22_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue474"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_22.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue475"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_23_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue476"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_23_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue477"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_23_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue478"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_23_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue479"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_23.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue47a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_24_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue47b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_24_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue47c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_24_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue47d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_24_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue47e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_24.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue47f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_25_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue480"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_25_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue481"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_25_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue482"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_25_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue483"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_25.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue484"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_26_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue485"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_26_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue486"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_26_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue487"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_26_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue488"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_26.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue489"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_27_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue48a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_27_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue48b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_27_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue48c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_27_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue48d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_27.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue48e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_28_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue48f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_28_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue490"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_28_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue491"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_28_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue492"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_28.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue493"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_29_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue494"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_29_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue495"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_29_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue496"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_29_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue497"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_29.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue498"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_30_0.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue499"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_30_1.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue49a"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_30_2.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue49b"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/souls_30_3.png",
+   "ascent": -5,
+   "height": 9,
+   "chars": [
+    "\ue49c"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/xp_30.png",
+   "ascent": -16,
+   "height": 4,
+   "chars": [
+    "\ue49d"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_0.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue49e"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_1.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue49f"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_2.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_3.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_4.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_5.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_6.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_7.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_8.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_9.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/v_slash.png",
+   "ascent": 6,
+   "height": 9,
+   "chars": [
+    "\ue4a8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_0.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4a9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_1.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4aa"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_2.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4ab"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_3.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4ac"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_4.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4ad"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_5.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4ae"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_6.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4af"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_7.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_8.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_9.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_pct.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_m.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_a.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/x_x.png",
+   "ascent": -14,
+   "height": 9,
+   "chars": [
+    "\ue4b6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_0_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4b7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_0_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4b8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_0_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4b9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_1_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4ba"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_1_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4bb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_1_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4bc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_2_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4bd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_2_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4be"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_2_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4bf"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_3_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4c0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_3_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4c1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_3_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4c2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_4_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4c3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_4_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4c4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_4_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4c5"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_5_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4c6"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_5_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4c7"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_5_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4c8"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_6_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4c9"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_6_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4ca"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_6_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4cb"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_7_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4cc"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_7_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4cd"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_7_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4ce"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_8_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4cf"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_8_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4d0"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_8_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4d1"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_9_a.png",
+   "ascent": -20,
+   "height": 11,
+   "chars": [
+    "\ue4d2"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_9_b.png",
+   "ascent": -22,
+   "height": 11,
+   "chars": [
+    "\ue4d3"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/r_9_c.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4d4"
+   ]
+  },
+  {
+   "type": "bitmap",
+   "file": "patootiedungeons:font/hud/lv.png",
+   "ascent": -21,
+   "height": 11,
+   "chars": [
+    "\ue4d5"
    ]
   }
  ]
