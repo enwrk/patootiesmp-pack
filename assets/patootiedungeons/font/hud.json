@@ -1762,7 +1762,7 @@
   },
   {
    "type": "bitmap",
-   "file": "patootiedungeons:font/hud/c_:.png",
+   "file": "patootiedungeons:font/hud/c_colon.png",
    "ascent": -17,
    "height": 7,
    "chars": [
